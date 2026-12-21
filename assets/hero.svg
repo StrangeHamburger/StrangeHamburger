@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">StrangeHamburger</title>
+  <desc id="dsc">编辑体海报：暖纸白色的宋体标题「能自己画的，就不引入依赖。」，上方是等宽小字署名，下方是技术栈与一道发丝线；右侧是一条缓慢扫动的大弧线，弧上有一点围巾红；右下角是域名。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0c"/>
+      <stop offset="0.55" stop-color="#0a0a0b"/>
+      <stop offset="1" stop-color="#08080a"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.84" cy="0.14" r="0.62">
+      <stop offset="0" stop-color="#1a2130" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#12161d" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8d857a" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8d857a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sweep { transform-origin: 1180px 190px; animation: sweep 90s linear infinite; }
+    @keyframes sweep { to { transform: rotate(360deg); } }
+    .dot { animation: glow 7s ease-in-out infinite; }
+    @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#light)"/>
+
+  <!-- structure: faint ring + slow sweeping arc -->
+  <circle cx="1180" cy="190" r="330" fill="none" stroke="#f3efe7" stroke-opacity="0.06" stroke-width="1.2"/>
+  <circle cx="1180" cy="190" r="248" fill="none" stroke="#f3efe7" stroke-opacity="0.035" stroke-width="1.2"/>
+  <g class="sweep">
+    <path d="M 1180 190 m 0 -330 a 330 330 0 0 0 -233.3 233.3" fill="none"
+          stroke="#f3efe7" stroke-opacity="0.3" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <!-- the scarf-red dot sits on the ring -->
+  <circle class="dot" cx="870" cy="77" r="4.5" fill="#d9503f"/>
+  <circle cx="870" cy="77" r="11" fill="#d9503f" opacity="0.18"/>
+
+  <!-- type -->
+  <text x="96" y="136" fill="#7b746a" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+        font-size="10.5" letter-spacing="5.6">STRANGEHAMBURGER</text>
+
+  <g font-family="'Songti SC', 'STSong', 'SimSun', 'PingFang SC', 'Microsoft YaHei', serif"
+     font-size="44" letter-spacing="3">
+    <text x="94" y="210" fill="#f5f1e9">能自己画的，</text>
+    <text x="94" y="272" fill="#cdc6ba">就不引入依赖。</text>
+  </g>
+
+  <rect x="96" y="306" width="188" height="1" fill="url(#hair)"/>
+
+  <text x="96" y="344" fill="#6d675e" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+        font-size="10.5" letter-spacing="2.8">ELECTRON · THREE.JS · PYTHON</text>
+
+  <text x="1104" y="344" fill="#57514a" text-anchor="end"
+        font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+        font-size="10.5" letter-spacing="3.4">QQHAMBURGER.TOP</text>
+
+  <rect width="1200" height="420" filter="url(#grain)" opacity="0.04"/>
+</svg>

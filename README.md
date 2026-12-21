@@ -1,4 +1,4 @@
-<img src="./assets/desktop.svg" width="100%" alt="一张桌面截图：右上角悬浮着灵动岛，中间一扇笔记窗口写着「世界头条切片」的进度，右下角是桌面宠物团团，底部是任务栏">
+<img src="./assets/hero.svg" width="100%" alt="StrangeHamburger：能自己画的，就不引入依赖。">
 
 我做的东西基本分三种：在桌面上捣乱的小部件、手搓的三维场景、把一堆混乱数据收成一张能看懂的图。
 
